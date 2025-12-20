@@ -2,7 +2,7 @@
 
 ###
 
-<h6 align="left">My name is Yavuzhan and I'm a Computer Science Student at Gazi University</h6>
+<p align="left">My name is Yavuzhan and I'm a Computer Science Student at Gazi University</p>
 
 ###
 
