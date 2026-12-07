@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">📚 I'm currently working on .NET MAUI Cross-Platform Development</p>
+<p align="left">📚 I'm currently working on iOS Mobile App Development</p>
 
 ###
 
